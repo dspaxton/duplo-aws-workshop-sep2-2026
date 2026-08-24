@@ -22,7 +22,7 @@ resource "aws_db_instance" "workshop" {
   storage_encrypted = false
 
   availability_zone      = "us-east-1d"
-  multi_az               = false
+  multi_az = true
   publicly_accessible    = true
   db_subnet_group_name   = "default"
   vpc_security_group_ids = [aws_security_group.app.id]
